@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Test treningowy HTML do egzaminu INF.03 — 30 pytań z odpowiedziami i omówieniem.">
+<title>HTML — test INF.03 · Zestaw 2</title>
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#14243a;background:#eff4f9;font-size:16px;--blue:#125bd6;--ink:#14243a;--muted:#52647a;--line:#d6e0ea}
+*{box-sizing:border-box}body{margin:0}button,a{touch-action:manipulation}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
+.top{background:#10243e;color:#fff;padding:19px max(20px,calc((100vw - 760px)/2));display:flex;align-items:center;gap:12px}.logo{background:#2258a0;border-radius:10px;padding:8px 10px;font:700 19px monospace}.top strong{font-size:17px}.top small{display:block;color:#bcd0ea;font-size:13px;margin-top:3px}
+main{max-width:760px;margin:0 auto;padding:24px 18px 48px}.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 10px 38px #19344b0a}.eyebrow{font-size:14px;color:#2459a4;font-weight:750;letter-spacing:.03em;text-transform:uppercase}h1{font-size:clamp(28px,6vw,42px);line-height:1.13;margin:10px 0 15px;letter-spacing:-.035em}h2{font-size:23px;margin:0 0 16px;line-height:1.3}p{line-height:1.6;color:var(--muted);margin:10px 0 18px}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:24px 0}.fact{background:#f1f6fc;border:1px solid #dfe9f3;border-radius:13px;padding:14px 10px;text-align:center}.fact b{font-size:22px;display:block;color:#174e9d}.fact span{font-size:14px;color:var(--muted)}.primary,.secondary{padding:14px 18px;border-radius:12px;border:1px solid transparent;font-weight:700;min-height:50px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}.primary{background:var(--blue);color:white}.primary:hover{background:#0d48ac}.secondary{background:white;border-color:#ccd8e5;color:#234260}.secondary:hover{background:#f0f5fa}.full{width:100%}.share{margin-top:18px;padding:22px 24px;display:grid;grid-template-columns:1fr 132px;gap:16px;align-items:center}.share h2{font-size:19px;margin:0}.share p{font-size:15px;margin:8px 0 12px}.share img{width:132px;height:132px;background:white}.share a{font-size:14px;color:#125bd6;font-weight:650;display:inline-block;margin:4px 12px 4px 0}
+.progress-head{display:flex;justify-content:space-between;font-size:14px;font-weight:700;color:var(--muted);margin:0 0 9px}.track{height:8px;background:#dce7f1;border-radius:99px;overflow:hidden;margin-bottom:20px}.bar{height:100%;background:#1260d9;transition:width .2s}.category{font-size:14px;color:#2d619f;font-weight:700;margin-bottom:10px}.question{font-size:clamp(21px,4.5vw,27px);line-height:1.38;white-space:pre-wrap;overflow-wrap:anywhere;margin-bottom:19px}.option{display:flex;align-items:center;text-align:left;width:100%;gap:12px;padding:14px 13px;border:1.5px solid #d4dfeb;background:#fff;border-radius:12px;color:var(--ink);margin:10px 0;min-height:60px;line-height:1.45;overflow-wrap:anywhere}.option:hover{border-color:#7ba9e8}.option.chosen{border-color:#125bd6;background:#eaf3ff;box-shadow:0 0 0 1px #125bd6}.letter{border:1px solid #d3deeb;background:#f2f6fb;border-radius:9px;min-width:36px;height:36px;display:grid;place-items:center;font-size:15px;font-weight:750}.chosen .letter{background:#125bd6;color:white;border-color:#125bd6}.answertext{white-space:pre-wrap;min-width:0}.controls{display:flex;gap:10px;margin-top:22px}.controls>*{flex:1}.controls button:disabled{opacity:.42;cursor:default}.navgrid{display:grid;grid-template-columns:repeat(10,1fr);gap:7px;margin:12px 0 18px}.navgrid button{min-height:38px;border:1px solid #d4dfeb;background:#fff;border-radius:8px;color:#153a67;font-weight:650}.navgrid .done{background:#dceaff;border-color:#9bbef5}.navgrid .current{outline:2px solid #125bd6;outline-offset:1px}.below{margin-top:19px}.mini{font-size:14px;color:var(--muted);line-height:1.5}.score{font-size:58px;font-weight:800;letter-spacing:-.06em;color:#125bd6;margin:4px 0}.scoreline{font-size:21px;font-weight:700;margin-bottom:12px}.review{border-top:1px solid var(--line);padding:18px 0}.review:first-child{border-top:none}.review h3{margin:6px 0 10px;font-size:17px;line-height:1.4;overflow-wrap:anywhere}.review p{margin:5px 0;overflow-wrap:anywhere;white-space:pre-wrap}.tag{display:inline-flex;font-size:13px;padding:5px 8px;border-radius:6px;font-weight:700}.ok{background:#dff5e7;color:#14663a}.bad{background:#ffeadf;color:#9f351a}.result-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.result-actions>*{flex:1}.hidden{display:none!important}.footer{text-align:center;color:#60728a;font-size:13px;padding:14px 0}
+@media(max-width:500px){main{padding:18px 12px 30px}.card{padding:20px 16px;border-radius:16px}.facts{gap:6px}.fact{padding:11px 4px}.fact span{font-size:13px}.share{grid-template-columns:1fr 104px;gap:8px}.share img{width:104px;height:104px}.navgrid{grid-template-columns:repeat(6,1fr)}.option{font-size:16px}.controls{gap:8px}.controls .primary,.controls .secondary{padding:12px 9px}.score{font-size:52px}}
+@media print{body{background:white}.top,.footer,.primary,.secondary,.share a,#quiz,#result{display:none!important}main{max-width:none}.card{box-shadow:none;border:0}.share{display:flex;flex-direction:column;text-align:center}.share img{width:300px;height:300px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="logo">&lt;/&gt;</div><div><strong>INF.03 · HTML</strong><small>Test treningowy · Zestaw 2</small></div></header>
+<main>
+<section id="home">
+<div class="card"><div class="eyebrow">Przygotowanie do egzaminu zawodowego</div><h1>Sprawdź swoją wiedzę z HTML – zestaw 2</h1><p>Rozwiąż 30 nowych autorskich pytań w stylu części pisemnej egzaminu INF.03. Do każdego pytania wybierz jedną poprawną odpowiedź.</p><div class="facts"><div class="fact"><b>30</b><span>pytań</span></div><div class="fact"><b>1 pkt</b><span>za odpowiedź</span></div><div class="fact"><b>~30 min</b><span>orientacyjnie</span></div></div><p>Zakres: struktura dokumentu, znaczniki semantyczne, linki, multimedia, listy, tabele, formularze i odczytywanie kodu. Wynik i objaśnienia pojawią się na końcu.</p><button class="primary full" id="start">Rozpocznij test</button><p class="mini" style="margin:12px 0 0">Bez logowania. Test nie jest oficjalnym arkuszem CKE.</p></div>
+<div class="card share"><div><h2>Udostępnij uczniom</h2><p>Po umieszczeniu pliku na hostingu skopiuj adres strony lub wygeneruj kod QR.</p><a id="copy" href="#">Skopiuj link</a><a id="makeqr" href="#">Pokaż kod QR</a><a href="#" id="print">Drukuj</a><div id="copy-status" class="mini" role="status"></div></div><img id="qrImage" class="hidden" alt="Kod QR prowadzący do testu"></div>
+</section>
+<section id="quiz" class="hidden"><div class="progress-head"><span id="position"></span><span id="answered"></span></div><div class="track"><div class="bar" id="bar"></div></div><div class="card"><div class="category" id="category"></div><h2 class="question" id="question" tabindex="-1"></h2><div id="options" role="group" aria-labelledby="question"></div><div class="controls"><button class="secondary" id="prev">Wstecz</button><button class="primary" id="next">Dalej</button></div></div><div class="card below"><h2 style="font-size:17px;margin:0">Przejdź do pytania</h2><div id="navgrid" class="navgrid"></div><button class="secondary full" id="finish">Zakończ i sprawdź wynik</button></div></section>
+<section id="result" class="hidden"><div class="card"><div class="eyebrow">Twój wynik</div><div class="score" id="percent"></div><div class="scoreline" id="scoreline"></div><p id="feedback"></p><div class="result-actions"><button class="primary" id="retry">Rozwiąż ponownie</button><button class="secondary" id="homebtn">Strona główna</button></div></div><div class="card below"><h2>Przegląd odpowiedzi</h2><p>Sprawdź poprawne rozwiązania i krótkie wyjaśnienia.</p><div id="review"></div></div></section>
+<div class="footer">HTML · Zestaw 2 · Materiał do samodzielnej nauki</div>
+</main>
+<script>
+const questions = [
+  {
+    "c": "Struktura dokumentu",
+    "q": "Który zapis pozwala dostosować obszar wyświetlania strony do szerokości ekranu telefonu?",
+    "o": [
+      "\u003cmeta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+      "\u003cmeta charset=\"viewport\">",
+      "\u003cbody width=\"device-width\">",
+      "\u003chtml screen=\"mobile\">"
+    ],
+    "a": 0,
+    "e": "Znacznik meta viewport ustala szerokość obszaru wyświetlania i skalę początkową, co pomaga w tworzeniu stron responsywnych."
+  },
+  {
+    "c": "Struktura dokumentu",
+    "q": "W którym elemencie dokumentu umieszcza się treść widoczną na stronie, np. nagłówki, akapity i obrazy?",
+    "o": [
+      "\u003chead>",
+      "\u003cmeta>",
+      "\u003cbody>",
+      "\u003ctitle>"
+    ],
+    "a": 2,
+    "e": "Element body zawiera treść dokumentu wyświetlaną w obszarze strony."
+  },
+  {
+    "c": "Składnia HTML",
+    "q": "Który z podanych fragmentów zawiera poprawnie zagnieżdżone elementy?",
+    "o": [
+      "\u003cp>\u003cem>Tekst\u003c/p>\u003c/em>",
+      "\u003cp>\u003cem>Tekst\u003c/em>\u003c/p>",
+      "\u003cp>\u003cem>Tekst\u003c/p>",
+      "\u003cp>Tekst\u003c/em>\u003c/p>"
+    ],
+    "a": 1,
+    "e": "Znaczniki zamykamy w odwrotnej kolejności do ich otwierania. Element em musi zostać zamknięty przed p."
+  },
+  {
+    "c": "Składnia HTML",
+    "q": "Który z poniższych elementów jest elementem pustym (void), czyli nie ma znacznika zamykającego ani zawartości?",
+    "o": [
+      "\u003cdiv>",
+      "\u003cp>",
+      "\u003cspan>",
+      "\u003cimg>"
+    ],
+    "a": 3,
+    "e": "Img jest elementem pustym. Nie należy dodawać znacznika \u003c/img>."
+  },
+  {
+    "c": "Formatowanie tekstu",
+    "q": "Który element służy do zachowania spacji i przejść do nowego wiersza w preformatowanym tekście?",
+    "o": [
+      "\u003cpre>",
+      "\u003cp>",
+      "\u003cem>",
+      "\u003csmall>"
+    ],
+    "a": 0,
+    "e": "Pre reprezentuje tekst preformatowany, w którym domyślnie zachowane są białe znaki i podziały wierszy."
+  },
+  {
+    "c": "Formatowanie tekstu",
+    "q": "Który zapis HTML przedstawia wzór chemiczny H₂O z cyfrą 2 w indeksie dolnym?",
+    "o": [
+      "H\u003csup>2\u003c/sup>O",
+      "H\u003csmall>2\u003c/small>O",
+      "H\u003csub>2\u003c/sub>O",
+      "H\u003cem>2\u003c/em>O"
+    ],
+    "a": 2,
+    "e": "Sub służy do oznaczania indeksu dolnego, natomiast sup – indeksu górnego."
+  },
+  {
+    "c": "Formatowanie tekstu",
+    "q": "Który element oznacza wyróżnienie akcentu znaczeniowego (nacisku) na słowo lub fragment zdania?",
+    "o": [
+      "\u003cu>",
+      "\u003cem>",
+      "\u003csup>",
+      "\u003chr>"
+    ],
+    "a": 1,
+    "e": "Em oznacza nacisk znaczeniowy; przeglądarki często wyświetlają go kursywą."
+  },
+  {
+    "c": "Znaki specjalne",
+    "q": "Jak zapisać znak & (ampersand) za pomocą encji HTML?",
+    "o": [
+      "&lt;",
+      "&ampersand",
+      "&quot;",
+      "&amp;"
+    ],
+    "a": 3,
+    "e": "Encja &amp; reprezentuje znak &."
+  },
+  {
+    "c": "Semantyka HTML",
+    "q": "Który element służy do umieszczenia widocznego podpisu ilustracji wewnątrz \u003cfigure>?",
+    "o": [
+      "\u003cfigcaption>",
+      "\u003ccaption>",
+      "\u003clabel>",
+      "\u003clegend>"
+    ],
+    "a": 0,
+    "e": "Element figcaption jest podpisem lub legendą elementu figure."
+  },
+  {
+    "c": "Semantyka HTML",
+    "q": "Jaki element najlepiej nadaje się do umieszczenia informacji o autorze, prawach autorskich i linkach końcowych w stopce dokumentu?",
+    "o": [
+      "\u003cheader>",
+      "\u003caside>",
+      "\u003cfooter>",
+      "\u003cmain>"
+    ],
+    "a": 2,
+    "e": "Footer reprezentuje stopkę dokumentu lub najbliższej odpowiedniej sekcji."
+  },
+  {
+    "c": "Semantyka HTML",
+    "q": "Który element jest ogólnym, niesemantycznym kontenerem przeznaczonym do grupowania treści blokowej?",
+    "o": [
+      "\u003carticle>",
+      "\u003cdiv>",
+      "\u003cnav>",
+      "\u003csection>"
+    ],
+    "a": 1,
+    "e": "Div jest ogólnym kontenerem bez własnego znaczenia semantycznego."
+  },
+  {
+    "c": "Odnośniki",
+    "q": "Która wartość atrybutu target powoduje otwarcie odnośnika w nowym kontekście przeglądania, zazwyczaj w nowej karcie?",
+    "o": [
+      "_self",
+      "_parent",
+      "_top",
+      "_blank"
+    ],
+    "a": 3,
+    "e": "Target='_blank' prosi przeglądarkę o otwarcie linku w nowym kontekście przeglądania."
+  },
+  {
+    "c": "Odnośniki",
+    "q": "Który zapis utworzy odnośnik służący do rozpoczęcia tworzenia wiadomości e-mail?",
+    "o": [
+      "\u003ca href=\"mailto:biuro@example.com\">Napisz\u003c/a>",
+      "\u003ca src=\"biuro@example.com\">Napisz\u003c/a>",
+      "\u003ca href=\"email://biuro@example.com\">Napisz\u003c/a>",
+      "\u003ca type=\"email\" href=\"biuro@example.com\">Napisz\u003c/a>"
+    ],
+    "a": 0,
+    "e": "Schemat mailto: w adresie href pozwala otworzyć skonfigurowaną aplikację pocztową."
+  },
+  {
+    "c": "Ścieżki względne",
+    "q": "Plik oferta.html jest w podkatalogu strony podstrony, a plik index.html znajduje się katalog wyżej. Jaki href prowadzi z oferta.html do index.html?",
+    "o": [
+      "index.html",
+      "./index.html",
+      "../index.html",
+      "podstrony/index.html"
+    ],
+    "a": 2,
+    "e": "Symbol ../ oznacza przejście do katalogu nadrzędnego."
+  },
+  {
+    "c": "Multimedia",
+    "q": "Który element HTML służy do osadzenia nagrania dźwiękowego, np. pliku MP3?",
+    "o": [
+      "\u003csound>",
+      "\u003caudio>",
+      "\u003cmusic>",
+      "\u003cmedia>"
+    ],
+    "a": 1,
+    "e": "Audio jest elementem przeznaczonym do osadzania dźwięku."
+  },
+  {
+    "c": "Multimedia",
+    "q": "Który zapis określa szerokość i wysokość obrazu w HTML jako odpowiednio 300 i 200 pikseli?",
+    "o": [
+      "\u003cimg src=\"kot.jpg\" size=\"300x200\" alt=\"Kot\">",
+      "\u003cimg src=\"kot.jpg\" height=\"300\" width=\"200\" alt=\"Kot\">",
+      "\u003cimg src=\"kot.jpg\" length=\"300\" height=\"200\" alt=\"Kot\">",
+      "\u003cimg src=\"kot.jpg\" width=\"300\" height=\"200\" alt=\"Kot\">"
+    ],
+    "a": 3,
+    "e": "Atrybut width oznacza szerokość, a height – wysokość obrazu, w pikselach."
+  },
+  {
+    "c": "Listy",
+    "q": "Które znaczniki należy zastosować do utworzenia terminu i jego opisu wewnątrz listy \u003cdl>?",
+    "o": [
+      "\u003cdt> i \u003cdd>",
+      "\u003cli> i \u003cul>",
+      "\u003ctr> i \u003ctd>",
+      "\u003col> i \u003cli>"
+    ],
+    "a": 0,
+    "e": "W liście opisowej dt oznacza termin lub nazwę, a dd – opis lub wartość."
+  },
+  {
+    "c": "Listy",
+    "q": "Jak sprawić, aby numerowanie listy uporządkowanej rozpoczynało się od liczby 5?",
+    "o": [
+      "\u003col value=\"5\">",
+      "\u003col index=\"5\">",
+      "\u003col start=\"5\">",
+      "\u003cul start=\"5\">"
+    ],
+    "a": 2,
+    "e": "Atrybut start elementu ol określa początkowy numer listy."
+  },
+  {
+    "c": "Tabele",
+    "q": "Który element służy do nadania tabeli tytułu lub podpisu?",
+    "o": [
+      "\u003clegend>",
+      "\u003ccaption>",
+      "\u003cthead>",
+      "\u003ctitle>"
+    ],
+    "a": 1,
+    "e": "Caption jest podpisem tabeli i należy umieścić go wewnątrz elementu table."
+  },
+  {
+    "c": "Tabele",
+    "q": "Jakiego atrybutu komórki tabeli należy użyć, aby zajmowała wysokość dwóch wierszy?",
+    "o": [
+      "colspan=\"2\"",
+      "rows=\"2\"",
+      "height=\"2\"",
+      "rowspan=\"2\""
+    ],
+    "a": 3,
+    "e": "Rowspan określa, ile wierszy obejmuje komórka tabeli."
+  },
+  {
+    "c": "Tabele",
+    "q": "Który element grupuje wiersze stanowiące nagłówek tabeli?",
+    "o": [
+      "\u003cthead>",
+      "\u003ctbody>",
+      "\u003ctfoot>",
+      "\u003cth>"
+    ],
+    "a": 0,
+    "e": "Thead grupuje wiersze nagłówkowe tabeli; pojedyncza komórka nagłówkowa to th."
+  },
+  {
+    "c": "Formularze",
+    "q": "Który element służy do wprowadzania wielowierszowego tekstu, np. treści wiadomości?",
+    "o": [
+      "\u003cinput type=\"text\">",
+      "\u003cinput type=\"message\">",
+      "\u003ctextarea>",
+      "\u003cselect>"
+    ],
+    "a": 2,
+    "e": "Textarea to pole tekstowe umożliwiające wpisywanie wielu wierszy."
+  },
+  {
+    "c": "Formularze",
+    "q": "Który typ pola formularza pozwala użytkownikowi niezależnie zaznaczyć lub odznaczyć każdą z kilku opcji?",
+    "o": [
+      "radio",
+      "checkbox",
+      "password",
+      "submit"
+    ],
+    "a": 1,
+    "e": "Pola checkbox można zaznaczać niezależnie od siebie, w przeciwieństwie do grup przycisków radio."
+  },
+  {
+    "c": "Formularze",
+    "q": "Który atrybut elementu \u003cinput> wyświetla podpowiedź w pustym polu tekstowym?",
+    "o": [
+      "value",
+      "title",
+      "name",
+      "placeholder"
+    ],
+    "a": 3,
+    "e": "Placeholder wyświetla krótką wskazówkę, gdy pole jest puste; nie zastępuje etykiety."
+  },
+  {
+    "c": "Formularze",
+    "q": "Który zapis ogranicza liczbę znaków wprowadzanych do pola tekstowego do 20?",
+    "o": [
+      "\u003cinput type=\"text\" maxlength=\"20\">",
+      "\u003cinput type=\"text\" size=\"20\">",
+      "\u003cinput type=\"text\" max=\"20\">",
+      "\u003cinput type=\"text\" length=\"20\">"
+    ],
+    "a": 0,
+    "e": "Maxlength ogranicza długość wprowadzanej wartości. Size określa orientacyjną szerokość pola."
+  },
+  {
+    "c": "Formularze",
+    "q": "Który zestaw elementów służy do utworzenia listy rozwijanej z wyborem spośród dostępnych opcji?",
+    "o": [
+      "\u003cul> i \u003cli>",
+      "\u003cinput> i \u003clabel>",
+      "\u003cselect> i \u003coption>",
+      "\u003ctable> i \u003ctr>"
+    ],
+    "a": 2,
+    "e": "Select tworzy kontrolkę wyboru, a option określa poszczególne możliwości."
+  },
+  {
+    "c": "Formularze",
+    "q": "Który zapis tworzy przycisk przeznaczony do wysłania danych formularza?",
+    "o": [
+      "\u003cbutton type=\"reset\">Wyślij\u003c/button>",
+      "\u003cbutton type=\"submit\">Wyślij\u003c/button>",
+      "\u003cbutton type=\"button\">Wyślij\u003c/button>",
+      "\u003cinput type=\"hidden\" value=\"Wyślij\">"
+    ],
+    "a": 1,
+    "e": "Przycisk typu submit rozpoczyna wysyłanie formularza, o ile jego poprawność została zweryfikowana."
+  },
+  {
+    "c": "Formularze",
+    "q": "Który element opisuje grupę pól formularza utworzoną za pomocą \u003cfieldset>?",
+    "o": [
+      "\u003ccaption>",
+      "\u003ctitle>",
+      "\u003cfigcaption>",
+      "\u003clegend>"
+    ],
+    "a": 3,
+    "e": "Legend jest podpisem grupy pól zawartej w fieldset."
+  },
+  {
+    "c": "HTML i JavaScript",
+    "q": "Który zapis poprawnie dołącza zewnętrzny plik JavaScript o nazwie skrypt.js?",
+    "o": [
+      "\u003cscript src=\"skrypt.js\">\u003c/script>",
+      "\u003clink rel=\"script\" href=\"skrypt.js\">",
+      "\u003cjs src=\"skrypt.js\">\u003c/js>",
+      "\u003cscript href=\"skrypt.js\">\u003c/script>"
+    ],
+    "a": 0,
+    "e": "Element script z atrybutem src wskazuje zewnętrzny skrypt."
+  },
+  {
+    "c": "Interpretacja kodu",
+    "q": "Co oznacza atrybut disabled w zapisie \u003cinput type=\"text\" disabled>?",
+    "o": [
+      "Pole jest niewidoczne.",
+      "Pole jest obowiązkowe.",
+      "Pole jest nieaktywne i jego wartość nie zostanie wysłana z formularzem.",
+      "Pole można edytować, ale nie można go wyczyścić."
+    ],
+    "a": 2,
+    "e": "Disabled wyłącza kontrolkę formularza; użytkownik nie może jej edytować, a jej wartość nie jest przesyłana przy wysłaniu formularza."
+  }
+];
+</script>
+<script>
+const $=id=>document.getElementById(id);let pos=0,answers=[],order=[];
+function show(id){for(const x of ['home','quiz','result'])$(x).classList.toggle('hidden',x!==id);window.scrollTo(0,0)}
+function shuffle(items){return items.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}
+function start(){pos=0;answers=Array(questions.length).fill(null);order=questions.map(q=>shuffle(q.o.map((t,i)=>({t,i}))));show('quiz');render()}
+function render(focus=false){let q=questions[pos];$('position').textContent='Pytanie '+(pos+1)+' z '+questions.length;let n=answers.filter(x=>x!==null).length;$('answered').textContent='Udzielono: '+n+'/'+questions.length;$('bar').style.width=(n/questions.length*100)+'%';$('category').textContent=q.c;$('question').textContent=q.q;$('options').replaceChildren();order[pos].forEach((opt,i)=>{let b=document.createElement('button');b.className='option'+(answers[pos]===opt.i?' chosen':'');b.setAttribute('aria-pressed',answers[pos]===opt.i);let l=document.createElement('span');l.className='letter';l.textContent='ABCD'[i];let t=document.createElement('span');t.className='answertext';t.textContent=opt.t;b.append(l,t);b.onclick=()=>{answers[pos]=opt.i;render();$('options').children[i].focus()};$('options').append(b)});$('prev').disabled=pos===0;$('next').textContent=pos===questions.length-1?'Sprawdź wynik':'Dalej';$('navgrid').replaceChildren();questions.forEach((q,i)=>{let b=document.createElement('button');b.textContent=i+1;b.className=(answers[i]!==null?'done ':'')+(i===pos?'current':'');b.setAttribute('aria-label','Pytanie '+(i+1)+(answers[i]!==null?', odpowiedziano':''));if(i===pos)b.setAttribute('aria-current','step');b.onclick=()=>{pos=i;render(true)};$('navgrid').append(b)});if(focus){window.scrollTo(0,0);$('question').focus({preventScroll:true})}}
+function finish(){let missed=answers.filter(x=>x===null).length;if(missed&&!confirm('Pozostało pytań bez odpowiedzi: '+missed+'. Czy zakończyć test?'))return;let score=questions.filter((q,i)=>q.a===answers[i]).length,pc=Math.round(score/questions.length*100);$('percent').textContent=pc+'%';$('scoreline').textContent=score+' / '+questions.length+' punktów';$('feedback').textContent=pc>=80?'Bardzo dobry wynik! Przejrzyj odpowiedzi, aby utrwalić materiał.':pc>=50?'Dobra baza. Przeanalizuj błędy i spróbuj ponownie.':'Warto powtórzyć podstawowe znaczniki i atrybuty HTML, a następnie ponowić test.';$('review').replaceChildren();questions.forEach((q,i)=>{let d=document.createElement('div');d.className='review';let tag=document.createElement('span');let correct=answers[i]===q.a;tag.className='tag '+(correct?'ok':'bad');tag.textContent=correct?'Poprawnie':answers[i]===null?'Brak odpowiedzi':'Niepoprawnie';let h=document.createElement('h3');h.textContent=(i+1)+'. '+q.q;d.append(tag,h);for(const [label,value] of [['Twoja odpowiedź',answers[i]===null?'Nie udzielono':q.o[answers[i]]],['Poprawna odpowiedź',q.o[q.a]],['Wyjaśnienie',q.e]]){let p=document.createElement('p'),b=document.createElement('strong');b.textContent=label+': ';p.append(b,document.createTextNode(value));d.append(p)}$('review').append(d)});show('result')}
+$('start').onclick=start;$('retry').onclick=start;$('homebtn').onclick=()=>show('home');$('prev').onclick=()=>{if(pos>0){pos--;render(true)}};$('next').onclick=()=>{if(pos===questions.length-1)finish();else{pos++;render(true)}};$('finish').onclick=finish;$('print').onclick=e=>{e.preventDefault();window.print()};$('copy').onclick=async e=>{e.preventDefault();try{await navigator.clipboard.writeText(location.origin+location.pathname);$('copy-status').textContent='Link skopiowany.'}catch{prompt('Skopiuj link do testu:',location.origin+location.pathname)}};
+</script>
+<script>
+document.getElementById('makeqr').onclick=e=>{e.preventDefault();if(!location.protocol.startsWith('http')){alert('Najpierw opublikuj plik na hostingu i otwórz go przez adres HTTPS.');return}const url=location.origin+location.pathname;const img=document.getElementById('qrImage');if(new TextEncoder().encode(url).length>78){alert('Adres jest zbyt długi. Użyj krótszego publicznego adresu lub funkcji kodu QR w przeglądarce.');return};const bytes=new TextEncoder().encode(url), n=33, bits=[];
+const add=(v,len)=>{for(let i=len-1;i>=0;i--)bits.push((v>>i)&1)};
+add(4,4);add(bytes.length,8);for(const b of bytes)add(b,8);
+add(0,Math.min(4,640-bits.length));while(bits.length%8)bits.push(0);
+const data=[];for(let i=0;i<bits.length;i+=8)data.push(bits.slice(i,i+8).reduce((a,b)=>a*2+b,0));
+for(let i=0;data.length<80;i++)data.push(i%2?17:236);
+function mul(x,y){let z=0;while(y){if(y&1)z^=x;x=(x<<1)^((x&128)?285:0);y>>=1}return z}
+let gen=[1],root=1;
+for(let i=0;i<20;i++){let g=Array(gen.length+1).fill(0);gen.forEach((v,j)=>{g[j]^=v;g[j+1]^=mul(v,root)});gen=g;root=mul(root,2)}
+let rem=[...data,...Array(20).fill(0)];
+for(let i=0;i<80;i++){const f=rem[i];for(let j=0;j<gen.length;j++)rem[i+j]^=mul(gen[j],f)}
+let code=[...data,...rem.slice(80)], stream=code.flatMap(v=>Array.from({length:8},(_,i)=>(v>>(7-i))&1));
+const m=Array.from({length:n},()=>Array(n).fill(null));
+function set(x,y,v){if(x>=0&&y>=0&&x<n&&y<n)m[y][x]=+!!v}
+function finder(cx,cy){for(let dy=-4;dy<=4;dy++)for(let dx=-4;dx<=4;dx++){let d=Math.max(Math.abs(dx),Math.abs(dy));set(cx+dx,cy+dy,d!==2&&d!==4)}}
+finder(3,3);finder(n-4,3);finder(3,n-4);
+for(let i=8;i<n-8;i++){set(i,6,i%2===0);set(6,i,i%2===0)}
+for(let dy=-2;dy<=2;dy++)for(let dx=-2;dx<=2;dx++)set(26+dx,26+dy,Math.max(Math.abs(dx),Math.abs(dy))!==1);
+let fmt=0x77c4,bit=i=>(fmt>>i)&1;
+for(let i=0;i<=5;i++)set(8,i,bit(i));set(8,7,bit(6));set(8,8,bit(7));set(7,8,bit(8));for(let i=9;i<15;i++)set(14-i,8,bit(i));
+for(let i=0;i<8;i++)set(n-1-i,8,bit(i));for(let i=8;i<15;i++)set(8,n-15+i,bit(i));set(8,n-8,1);
+let k=0;
+for(let right=n-1;right>=1;right-=2){if(right===6)right=5;for(let v=0;v<n;v++){let y=((right+1)&2)===0?n-1-v:v;for(let j=0;j<2;j++){let x=right-j;if(m[y][x]===null)set(x,y,(stream[k++]||0)^((x+y)%2===0))}}}
+if(k!==807)throw Error('Incorrect module count '+k);
+let path='';m.forEach((row,y)=>row.forEach((v,x)=>{if(v)path+='M'+(x+4)+' '+(y+4)+'h1v1h-1z'}));
+const svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" shape-rendering="crispEdges"><rect width="41" height="41" fill="white"/><path d="'+path+'" fill="black"/></svg>';img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);img.classList.remove('hidden')};
+</script></body>
+</html>
+
+
+
